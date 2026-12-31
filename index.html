@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Space Slop</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="vendor/p5.min.js"></script>
+  <script type="module" src="src/main.js"></script>
+  <main>
+    <header>
+      <b>SPACE SLOP <small>/ 02</small></b
+      ><span id="status"></span
+      ><button id="zoom" aria-label="Powiększenie planszy">＋</button
+      ><button id="pause">Pauza</button>
+    </header>
+    <div id="board">
+      <button id="dna">DNA ↗</button>
+      <button id="crew">Ekspedytorzy ↗</button>
+      <button id="world">Świat ↗</button>
+      <button id="mission">Ekspedycja ↗</button>
+    </div>
+  </main>
+  <dialog>
+    <form method="dialog"><button aria-label="Zamknij">×</button></form>
+    <article></article>
+  </dialog>
+</html>
